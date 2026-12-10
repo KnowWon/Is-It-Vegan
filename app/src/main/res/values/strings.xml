@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Is It Vegan</string>
+    <string name="torch_on">Turn On Flashlight</string>
+    <string name="torch_off">Turn Off Flashlight</string>
+</resources>
